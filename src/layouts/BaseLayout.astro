@@ -1,0 +1,58 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'Shungleemain 的個人空間 — 筆記、創作與開發紀錄。',
+} = Astro.props;
+
+const pathname = Astro.url.pathname;
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#002FA7" />
+    <title>{title} | SHUNGLEEMAIN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          SHUNGLEEMAIN
+        </a>
+        <nav class="nav-links" aria-label="主導覽">
+          <a href="/" class={pathname === '/' ? 'active' : ''}>文章</a>
+          <a href="/about" class={pathname.startsWith('/about') ? 'active' : ''}>關於</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© {year} SHUNGLEEMAIN.COM</span>
+        <span>IKB #002FA7 · Powered by Astro & Cloudflare Pages</span>
+      </div>
+    </footer>
+  </body>
+</html>

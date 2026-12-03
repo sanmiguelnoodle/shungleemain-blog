@@ -1,0 +1,58 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+function formatDate(date: Date) {
+  return date.toLocaleDateString('zh-TW', {
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  });
+}
+---
+
+<BaseLayout title="首頁">
+  <section class="ikb-banner">
+    <div class="container">
+      <span class="hero-eyebrow">SHUNGLEEMAIN.COM // ARCHIVE</span>
+      <h1 class="hero-title">在克萊因藍裡，<br />記錄想法與作品。</h1>
+      <p class="hero-desc">
+        這裡收藏我的開發日誌、創作切片與日常思緒。純粹、俐落、無雜訊。
+      </p>
+    </div>
+  </section>
+
+  <section class="posts-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Latest Posts</h2>
+        <span class="section-count">共 {posts.length} 篇</span>
+      </div>
+
+      <div class="post-grid">
+        {posts.map((post) => (
+          <a href={`/blog/${post.id}/`} class="post-card">
+            <div>
+              <time class="post-date" datetime={post.data.pubDate.toISOString()}>
+                {formatDate(post.data.pubDate)}
+              </time>
+              <h3>{post.data.title}</h3>
+              <p>{post.data.description}</p>
+            </div>
+            {post.data.tags.length > 0 && (
+              <div class="tag-list">
+                {post.data.tags.map((tag) => (
+                  <span class="tag">#{tag}</span>
+                ))}
+              </div>
+            )}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
