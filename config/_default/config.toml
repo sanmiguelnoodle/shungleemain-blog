@@ -1,0 +1,13 @@
+# 部署前先改成你自己的網址
+baseurl      = "https://blog.shungleemain.com/"
+languageCode = "zh-tw"
+title        = "生力麵的部落格"
+
+# 預設語言
+defaultContentLanguage = "zh-tw"
+
+# 預設語言是 zh-tw、ja、ko 其中之一時，把 hasCJKLanguage 設為 true
+hasCJKLanguage = true
+
+[pagination]
+    pagerSize = 10

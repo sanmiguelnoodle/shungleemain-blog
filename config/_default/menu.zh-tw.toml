@@ -1,0 +1,45 @@
+[[main]]
+    identifier = "home"
+    name       = "首頁"
+    url        = "/"
+    weight     = 1
+    [main.params]
+        icon = "home"
+
+[[main]]
+    identifier = "archives"
+    name       = "歸檔"
+    url        = "/archives/"
+    weight     = 2
+    [main.params]
+        icon = "archives"
+
+[[main]]
+    identifier = "search"
+    name       = "搜尋"
+    url        = "/search/"
+    weight     = 3
+    [main.params]
+        icon = "search"
+
+[[main]]
+    identifier = "about"
+    name       = "關於"
+    url        = "/about/"
+    weight     = 4
+    [main.params]
+        icon = "user"      
+
+[[social]]
+    identifier = "github"
+    name       = "GitHub"
+    url        = "https://github.com/sanmiguelnoodle"
+    [social.params]
+        icon = "brand-github"
+
+[[social]]
+    identifier = "RSS"
+    name       = "RSS"
+    url        = "/index.xml"
+    [social.params]
+        icon = "rss"

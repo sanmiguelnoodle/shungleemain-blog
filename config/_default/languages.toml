@@ -1,0 +1,14 @@
+[zh-tw]
+    languageCode      = "zh-tw"
+    languageName      = "繁體中文"
+    languagedirection = "ltr"
+    title             = "生力麵的部落格"
+    weight            = 1
+
+[en]
+    disabled          = true  # 改成 false，就會同時發佈 /en/ 英文版。
+    languageCode      = "en-us"
+    languageName      = "English"
+    languagedirection = "ltr"
+    title             = "Shunglee's Blog"
+    weight            = 2

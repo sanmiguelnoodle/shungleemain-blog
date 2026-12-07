@@ -1,0 +1,88 @@
+toggleMenu = "切換選單"
+darkMode   = "深色模式"
+
+[list]
+    page       = "{{ .Count }} 個頁面"
+    section    = "章節"
+    subsection = "子章節"
+
+[article]
+    back            = "返回"
+    tableOfContents = "目錄"
+    relatedContent  = "相關文章"
+    lastUpdatedOn   = "最後更新於"
+    readingTime     = "閱讀時間：{{ .Count }} 分鐘"
+    pageview        = "瀏覽次數 "
+
+    [article.alert]
+        note      = "備註"
+        tip       = "提示"
+        important = "重要"
+        warning   = "警告"
+        caution   = "注意"
+
+[notFound]
+    title    = "404 錯誤"
+    subtitle = "頁面不存在"
+
+[widget]
+    [widget.archives]
+        title = "歸檔"
+        more  = "更多"
+
+    [widget.tagCloud]
+        title = "標籤雲"
+
+    [widget.categoriesCloud]
+        title = "分類"
+
+[search]
+    title       = "搜尋"
+    placeholder = "輸入關鍵字…"
+    resultTitle = "#PAGES_COUNT 個結果 （用時 #TIME_SECONDS 秒）"
+
+[footer]
+    builtWith  = "使用 {{ .Generator }} 建置"
+    designedBy = "佈景主題 {{ .Theme }} 由 {{ .DesignedBy }} 設計"
+    runTime    = "已運作 %d 天 %h 小時 %m 分鐘"
+    loading    = "載入中..."
+
+[cookies]
+    title             = "Cookie 同意"
+    text              = "我們使用 Cookie 來增強您的瀏覽體驗並分析網站流量。"
+    acceptAll         = "全部接受"
+    deny              = "拒絕"
+    managePreferences = "管理偏好設定"
+    settingsTitle     = "Cookie 偏好設定"
+    savePreferences   = "儲存偏好設定"
+    cancel            = "取消"
+    footerLink        = "Cookie 設定"
+    commentsDisabled  = "留言功能已停用，請先接受功能性 Cookie。"
+
+    [cookies.necessary]
+        title = "必要"
+        text  = "這些 Cookie 是網站運作所必需的，無法停用。"
+
+    [cookies.analytics]
+        title = "分析"
+        text  = "這些 Cookie 幫助我們瞭解造訪者如何與我們的網站互動。"
+
+    [cookies.functional]
+        title = "功能性"
+        text  = "這些 Cookie 啟用留言和嵌入內容等功能。"
+
+[stats]
+    subtitle            = "紀錄創作點滴"
+    posts               = "文章總數"
+    words               = "總字數"
+    runtime             = "運作天數"
+    contribution_heatmap = "年度文章貢獻熱力圖"
+    categories          = "分類分佈"
+    tags                = "熱門標籤"
+    weekly_activity     = "週發佈活躍度"
+    hourly_activity     = "時段發佈活躍度"
+    less                = "少"
+    more                = "多"
+
+foldcode_summary  = "點選展開程式碼"
+foldcode_collapse = "點選收合程式碼"

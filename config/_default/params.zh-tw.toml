@@ -1,0 +1,30 @@
+# 內容所在的子目錄，將顯示在首頁和歸檔頁
+mainSections = ["post"]
+# 在 RSS 中輸出全文
+rssFullContent = true
+favicon        = "img/favicon.jpg"
+
+# 排序方式: "default", "lastmod"
+SortBy              = "default"
+
+[footer]
+    customText = "這裡可以自訂頁尾內容"
+
+[dateFormat]
+    # 使用當地日期格式
+    published   = ":date_medium"
+    lastUpdated = ":date_medium"
+
+[sidebar]
+    emoji    = "🍜"
+    subtitle = "生力麵的個人部落格"
+    avatar   = "img/avatar.jpg"
+
+[article]
+    headingAnchor = true
+    math          = false
+    readingTime   = true
+
+    [article.license]
+        enabled = true
+        default = "採用 CC BY-NC-SA 4.0 授權條款"

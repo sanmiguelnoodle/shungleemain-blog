@@ -1,7 +1,6 @@
-dist/
-.astro/
-node_modules/
-npm-debug.log*
-.env
-.env.production
+public
+resources
+.hugo_build.lock
 .DS_Store
+assets/jsconfig.json
+.vscode/
