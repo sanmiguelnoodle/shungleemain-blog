@@ -30,6 +30,14 @@
     [main.params]
         icon = "user"      
 
+[[main]]
+    identifier = "links"
+    name       = "友連"
+    url        = "/links/"
+    weight     = 5
+    [main.params]
+        icon = "link"
+
 [[social]]
     identifier = "github"
     name       = "GitHub"
