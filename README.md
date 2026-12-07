@@ -28,9 +28,9 @@ hugo server
 3. 設定：Production branch `main`、Framework preset `Hugo`、Build command `hugo --gc --minify`、Build output directory `public`
 4. 環境變數：`HUGO_VERSION` = `0.157.0`、`GO_VERSION` = `1.25.5`（Cloudflare 預設版本太舊，一定要加）
 5. 按 Save and Deploy，拿到 `https://shungleemain-blog.pages.dev`
-6. 在 Pages 專案的 Custom domains 綁自己的網域，例如 `blog.shungleemain.com`（DNS 在 Cloudflare 會自動加紀錄）
+6. 在 Pages 專案的 Custom domains 綁自己的網域，例如 `www.shungleemain.com`（DNS 在 Cloudflare 會自動加紀錄）
 
-> 網址在 `config/_default/config.toml` 的 `baseurl`，目前是 `https://blog.shungleemain.com/`。換網域的話改這裡再推一次，Cloudflare 會自動重建。
+> 網址在 `config/_default/config.toml` 的 `baseurl`，目前是 `https://www.shungleemain.com/`。換網域的話改這裡再推一次，Cloudflare 會自動重建。
 
 ## 寫文章
 

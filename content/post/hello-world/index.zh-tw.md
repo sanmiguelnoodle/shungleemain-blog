@@ -60,7 +60,7 @@ Cloudflare 預設的 Hugo 是 0.147.7、Go 是 1.24.3，都太舊，佈景主題
 
 ### 第 3 步：綁自己的網域
 
-1. 在 Pages 專案裡點 Custom domains → Set up a custom domain，輸入你的網址，例如 `blog.shungleemain.com`
+1. 在 Pages 專案裡點 Custom domains → Set up a custom domain，輸入你的網址，例如 `www.shungleemain.com`
 2. DNS 在 Cloudflare 的話，它會自動幫你加紀錄；如果 DNS 不在 Cloudflare，就去你的 DNS 商加一筆 CNAME 指到 `shungleemain-blog.pages.dev`
 3. HTTPS 憑證 Cloudflare 會自動發
 
@@ -69,7 +69,7 @@ Cloudflare 預設的 Hugo 是 0.147.7、Go 是 1.24.3，都太舊，佈景主題
 `config/_default/config.toml` 裡的 `baseurl` 改成你的網域：
 
 ```toml
-baseurl = "https://blog.shungleemain.com/"
+baseurl = "https://www.shungleemain.com/"
 ```
 
 在 `config/_default/languages.toml` 的 `[zh-tw]` 下修改 `title`。如需發佈英文版，在 `[en]` 下設定 `disabled = false` 並修改英文站名。

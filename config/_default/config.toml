@@ -1,5 +1,5 @@
 # 部署前先改成你自己的網址
-baseurl      = "https://blog.shungleemain.com/"
+baseurl      = "https://www.shungleemain.com/"
 languageCode = "zh-tw"
 title        = "生力麵的部落格"
 
