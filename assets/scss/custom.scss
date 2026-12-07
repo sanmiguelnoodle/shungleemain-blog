@@ -30,6 +30,10 @@
     --code-background-color: #f2f1eb;
     --code-text-color: #24292f;
 
+    /* 字型：英文字母 Google Sans、其他字元 Noto Sans TC、文章內文 Noto Serif TC */
+    --base-font-family: "Google Sans", "Noto Sans TC", var(--sys-font-family), sans-serif;
+    --article-font-family: "Google Sans", "Noto Serif TC", var(--sys-font-family), serif;
+
     &[data-scheme="dark"] {
         --body-background: #101214;
         --body-text-color: #c9d1d9;
