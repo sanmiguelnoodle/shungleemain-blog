@@ -22,16 +22,18 @@
     default = "auto"
 
 [comments]
-    enabled  = false
+    enabled  = true
     provider = "waline"
     
 [comments.waline]
-    # Set your own endpoint before enabling comments.
-    serverURL    = ""
+    # Waline 伺服器（Cloudflare Workers，waline.shungleemain.com）
+    serverURL    = "https://waline.shungleemain.com"
+    lang         = "zh-TW"
     pageview     = true
     emoji        = ["https://unpkg.com/@waline/emojis@1.0.1/weibo"]
     requiredMeta = ["name"]
+    imageUploader = false
 
     [comments.waline.locale]
-        admin       = "Admin"
-        placeholder = ""
+        admin       = "站長"
+        placeholder = "寫下你的留言…"
