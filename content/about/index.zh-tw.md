@@ -12,8 +12,8 @@ section_titles:
 profile:
     name: "生力麵"
     role: "部落客"
-    bio: "住在台北，寫寫東西、記記生活。"
-    tags: ["部落格", "台北", "生活"]
+    bio: "住在新北，寫寫東西、記記生活。"
+    tags: ["部落格", "新北", "生活"]
 
 links:
   - title: GitHub
@@ -31,7 +31,7 @@ links:
 
 about_me:
   - label: "所在地"
-    text: "台北"
+    text: "新北"
     icon: "map-pin"
   - label: "信箱"
     text: "prumlin@shungleemain.com"
