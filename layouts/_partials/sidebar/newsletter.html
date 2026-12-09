@@ -1,0 +1,40 @@
+{{- /* 電子報訂閱表單：POST 到 news.shungleemain.com 的 Worker（雙重確認） */ -}}
+<div class="sidebar-newsletter">
+    <p class="sidebar-newsletter-title">📬 訂閱電子報</p>
+    <p class="sidebar-newsletter-desc">有新文章時寄到你的信箱，不寄廣告，隨時可以取消訂閱。</p>
+    <form id="newsletter-form" novalidate>
+        <label class="visually-hidden" for="newsletter-email">電子信箱</label>
+        <input type="email" id="newsletter-email" name="email" placeholder="你的電子信箱" autocomplete="email" required>
+        <button type="submit">訂閱</button>
+    </form>
+    <p id="newsletter-result" class="sidebar-newsletter-result" aria-live="polite"></p>
+</div>
+<script>
+    document.getElementById('newsletter-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const form = e.target;
+        const result = document.getElementById('newsletter-result');
+        const button = form.querySelector('button[type="submit"]');
+        const email = form.email.value.trim();
+        if (!email) {
+            result.textContent = '請先填電子信箱';
+            return;
+        }
+        button.disabled = true;
+        result.textContent = '處理中…';
+        try {
+            const res = await fetch('https://news.shungleemain.com/subscribe', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ email }),
+            });
+            const data = await res.json();
+            result.textContent = data.message || '處理完成';
+            if (data.ok) form.reset();
+        } catch {
+            result.textContent = '連線失敗，請稍後再試';
+        } finally {
+            button.disabled = false;
+        }
+    });
+</script>

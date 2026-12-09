@@ -1,0 +1,86 @@
+/* 電子報訂閱表單（左側邊欄） */
+.sidebar-newsletter {
+    background: var(--card-background);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 14px;
+    margin: 16px 0 4px;
+
+    .sidebar-newsletter-title {
+        margin: 0 0 4px;
+        font-weight: 700;
+        font-size: 1.5rem;
+        color: var(--card-text-color-main);
+    }
+
+    .sidebar-newsletter-desc {
+        margin: 0 0 10px;
+        font-size: 1.3rem;
+        line-height: 1.6;
+        color: var(--card-text-color-secondary);
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    input[type="email"] {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 8px 10px;
+        border: 1px solid var(--card-separator-color);
+        border-radius: 8px;
+        background: var(--body-background);
+        color: var(--card-text-color-main);
+        font: inherit;
+        font-size: 1.4rem;
+
+        &:focus {
+            outline: 2px solid var(--accent-color);
+            outline-offset: 1px;
+        }
+    }
+
+    button[type="submit"] {
+        padding: 8px 10px;
+        border: none;
+        border-radius: 8px;
+        background: var(--accent-color);
+        color: var(--accent-color-text);
+        font: inherit;
+        font-size: 1.4rem;
+        font-weight: 600;
+        cursor: pointer;
+
+        &:hover:not(:disabled) {
+            background: var(--accent-color-darker);
+        }
+
+        &:disabled {
+            opacity: 0.6;
+            cursor: default;
+        }
+    }
+
+    .sidebar-newsletter-result {
+        margin: 8px 0 0;
+        font-size: 1.3rem;
+        line-height: 1.6;
+        color: var(--card-text-color-secondary);
+
+        &:empty {
+            display: none;
+        }
+    }
+
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+}
